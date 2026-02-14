@@ -3,70 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidhi Chudasama | Logistics & Supply Chain Professional</title>
+    <title>Vidhi Chudasama | Logistics Specialist</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
     <style>
-        :root { --primary: #1a2a6c; --accent: #f2a900; --dark: #000b29; }
-        body { font-family: 'Arial', sans-serif; margin: 0; color: #333; background: #f4f7f6; }
-        header { background: linear-gradient(to right, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 80px 20px; text-align: center; }
-        .container { max-width: 1000px; margin: auto; padding: 40px 20px; }
-        .card { background: white; padding: 25px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
-        .badge { background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8em; margin-right: 5px; display: inline-block; margin-bottom: 10px; }
-        h2 { color: var(--primary); border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 5px; }
-        .btn { background: var(--accent); color: var(--dark); padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 50px; display: inline-block; transition: 0.3s; }
-        .btn:hover { transform: scale(1.05); background: #e09b00; }
+        :root {
+            --glass: rgba(255, 255, 255, 0.1);
+            --accent: #00d2ff;
+            --text: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--glass);
+        }
+
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            opacity: 0.8;
+            font-weight: 300;
+        }
+
+        .visa-badge {
+            display: inline-block;
+            background: rgba(0, 210, 255, 0.2);
+            border: 1px solid var(--accent);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            transition: 0.4s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--accent);
+        }
+
+        h2 { color: var(--accent); font-size: 1.8rem; }
+
+        .skill-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 6px 15px;
+            margin: 5px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            border: 1px solid transparent;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: #000;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 40px;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0, 210, 255, 0.5);
+        }
+
+        ul { padding-left: 20px; opacity: 0.9; }
+        li { margin-bottom: 10px; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+        }
     </style>
 </head>
 <body>
 
-<header>
-    <div data-aos="zoom-in">
-        <h1>Vidhi Chudasama</h1>
-        <p>Master of Supply Chain Management (AUT) | Logistics Specialist</p>
-        <p>📍 Auckland, NZ | Open Work Visa until March 2028</p>
-    </div>
-</header>
-
 <div class="container">
-    <section class="card" data-aos="fade-up">
-        <h2>Professional Profile</h2>
-        <p>Logistics professional with a Master's from AUT[cite: 8]. Currently managing high-volume 3PL operations, specializing in inventory accuracy, multi-client coordination, and WMS management[cite: 3, 4].</p>
-    </section>
+    <nav data-aos="fade-down">
+        <div style="font-weight: 800; font-size: 1.2rem;">VC.LOGISTICS</div>
+        <div>Auckland, New Zealand</div>
+    </nav>
 
-    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <div class="card" style="flex: 1; min-width: 300px;" data-aos="fade-right">
-            <h2>Technical Skills</h2>
-            <div class="badge">Extensiv WMS</div>
-            <div class="badge">Zoho CRM</div>
-            <div class="badge">MS Excel (Reporting)</div>
-            <div class="badge">BACC Readiness</div>
-            <div class="badge">Returns Management</div>
+    <header class="hero">
+        <h1 data-aos="zoom-out">Vidhi Chudasama</h1>
+        <p data-aos="fade-up" data-aos-delay="200">Master of Supply Chain Management & Logistics Specialist</p>
+        <div class="visa-badge" data-aos="fade-up" data-aos-delay="400">
+            Open Work Visa until March 2028
         </div>
-        
-        <div class="card" style="flex: 1; min-width: 300px;" data-aos="fade-left">
-            <h2>MHE Qualifications</h2>
-            <p>✔ Reach Truck & Forklift (RT Certified) [cite: 57]</p>
-            <p>✔ Aisle Master Operator [cite: 47]</p>
-            <p>✔ Stock Picker & Harness Safety [cite: 58]</p>
+        <br>
+        <a href="mailto:vidhiii93@gmail.com" class="cta-button" data-aos="fade-up" data-aos-delay="600">Hire Vidhi</a>
+    </header>
+
+    <div class="grid">
+        <div class="glass-card" data-aos="fade-up">
+            <h2>Inventory Control</h2>
+            <p>Expertise in maintaining high-volume 3PL accuracy using systems like <strong>Extensiv WMS</strong>.</p>
+            <div class="skill-tag">Cycle Counting</div>
+            <div class="skill-tag">Discrepancy Investigation</div>
+            <div class="skill-tag">Stock Adjustments</div>
+            <div class="skill-tag">Zoho CRM</div>
+        </div>
+
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+            <h2>Certifications</h2>
+            <p>Certified operator for heavy material handling equipment (MHE).</p>
+            <ul>
+                <li>Reach Truck & Forklift (RT Certified)</li>
+                <li>Aisle Master Operator</li>
+                <li>Stock Picker & Harness Safety</li>
+            </ul>
+        </div>
+
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+            <h2>Education</h2>
+            <p><strong>Master of Supply Chain Management</strong></p>
+            <p>Auckland University of Technology (AUT)</p>
+            <p style="font-size: 0.9rem; opacity: 0.7;">Focus on operational documentation, reporting accuracy, and process improvement.</p>
         </div>
     </div>
 
-    <section class="card" data-aos="fade-up">
-        <h2>Key Career Highlights</h2>
-        <ul>
-            <li><strong>Online Distribution:</strong> Managed dispatches for 1000+ SKUs with high system accuracy[cite: 15].</li>
-            <li><strong>Spark NZ:</strong> Achieved Top 3 ranking in business margin contribution[cite: 32].</li>
-            <li><strong>Chameleon:</strong> Generated over $95,000 in revenue through structured sales[cite: 37].</li>
-        </ul>
+    <section class="glass-card" style="margin-top: 50px;" data-aos="fade-up">
+        <h2>Career Highlights</h2>
+        <div class="grid" style="margin-top: 20px; grid-template-columns: 1fr 1fr;">
+            <div>
+                <h3 style="color: #fff;">Online Distribution (3PL)</h3>
+                <p>Coordinated bulk dispatches of 1000+ SKUs ensuring 100% system allocation accuracy.</p>
+            </div>
+            <div>
+                <h3 style="color: #fff;">Spark NZ</h3>
+                <p>Achieved Top 3 ranking in business margin contribution while maintaining high volume transactions.</p>
+            </div>
+        </div>
     </section>
 
-    <div style="text-align: center; margin-top: 40px;">
-        <p>Ready for full-time Logistics or Inventory Controller roles.</p>
-        <a href="mailto:vidhiii93@gmail.com" class="btn">Email Vidhi Now</a>
-    </div>
+    <footer style="text-align: center; margin-top: 100px; padding-bottom: 50px; opacity: 0.5;">
+        &copy; 2026 Vidhi Chudasama | Logistics & Supply Chain Portfolio
+    </footer>
 </div>
 
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script> AOS.init({ duration: 1000 }); </script>
+<script>
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+</script>
 </body>
 </html>
